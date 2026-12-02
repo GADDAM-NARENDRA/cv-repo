@@ -109,6 +109,3 @@ and `results/metrics/headline_table.csv`.
 Codella N. et al., "Skin Lesion Analysis Toward Melanoma Detection 2018: A Challenge Hosted
 by the International Skin Imaging Collaboration (ISIC)", arXiv:1902.03368, 2019.
 Tschandl P., Rosendahl C., Kittler H., "The HAM10000 dataset", Scientific Data 5, 180161, 2018.
-
-## Licence
-Code: MIT (see `LICENSE`). Dataset: CC0, not redistributed here.
