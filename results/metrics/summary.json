@@ -1,0 +1,72 @@
+{
+  "dataset": {
+    "n_total": 100,
+    "n_dev": 20,
+    "n_test": 80,
+    "work_size": [
+      170,
+      256
+    ],
+    "lesion_area_frac_mean": 0.2749226668378704,
+    "lesion_area_frac_min": 0.0133056640625,
+    "lesion_area_frac_max": 0.8181355794270834,
+    "noise_params": {
+      "exposure": 0.08,
+      "full_well": 500.0,
+      "read_sigma": 0.003,
+      "impulse": 0.004,
+      "jpeg_q": 70
+    }
+  },
+  "best_classic_by_boundary": "meanshift",
+  "best_overall_final": "hybrid",
+  "runtime_s": 1954.1,
+  "noise": {
+    "sigma_clean": 1.1758,
+    "sigma_noisy": 14.106,
+    "residual_std": 19.3534,
+    "impulse_flagged": 0.0111
+  },
+  "filters": {
+    "bilateral": {
+      "psnr": 28.6106,
+      "ssim": 0.7203,
+      "ms": 0.9441
+    },
+    "box": {
+      "psnr": 30.3589,
+      "ssim": 0.7772,
+      "ms": 0.0562
+    },
+    "gaussian": {
+      "psnr": 30.7893,
+      "ssim": 0.8055,
+      "ms": 0.1995
+    },
+    "median": {
+      "psnr": 31.2867,
+      "ssim": 0.7919,
+      "ms": 3.8871
+    },
+    "naaf": {
+      "psnr": 31.5007,
+      "ssim": 0.8178,
+      "ms": 9.2618
+    },
+    "naaf_impulse_only": {
+      "psnr": 23.399,
+      "ssim": 0.302,
+      "ms": NaN
+    },
+    "naaf_no_impulse_stage": {
+      "psnr": 29.2506,
+      "ssim": 0.7603,
+      "ms": NaN
+    },
+    "none": {
+      "psnr": 22.3494,
+      "ssim": 0.2781,
+      "ms": 0.0017
+    }
+  }
+}
