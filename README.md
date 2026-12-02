@@ -1,7 +1,7 @@
 # Lesion Segmentation in Low-Light Smartphone Dermoscopy
 
 **Course:** 21AI639 Computer Vision and Image Processing, Assignment 1
-**Author:** Narendra Gaddam (Roll No.: `<ROLL NUMBER>`)
+**Author:** Narendra Gaddam 
 
 This repository holds the code and results for my assignment on extracting objects
 from noisy images. The object is a pigmented skin lesion and the noise is what a
